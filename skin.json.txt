@@ -1,0 +1,19 @@
+{
+  "name": "Nourdity6 mod",
+  "author": "Nourdity6",
+  "version": "1.0",
+  "theme": {
+    "colorAccentPrimary":   "#ff7300",
+    "colorAccentSecondary": "#d74b00",
+    "colorBackground":      "#002b33",
+    "colorTabBar":          "#002b33",
+    "colorBorder":          "#ff7300",
+    "colorText":            "#ffffff"
+    "backgroundImage": "background.jpg",
+    "backgroundPosition": "center",
+    "backgroundSize": "cover",
+    "backgroundOpacity": 0.4
+    "soundBackground": "musique.mp3 ",
+    "soundBackgroundVolume": 0.3
+  }
+}
